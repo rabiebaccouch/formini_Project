@@ -3,6 +3,14 @@
 .env.production
 /vendor/
 /node_modules/
+node_modules/
+.angular/
+angular-client/.angular/
+angular-client/dist/
+backend/dist/
+backend/uploads/
+Formini-Test-Project/reports/
+coverage/
 /public/build/
 /public/hot
 /storage/logs/
